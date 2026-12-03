@@ -1,0 +1,25 @@
+#topnav li { position: relative; }
+#topnav .wsite-menu-wrap { position: absolute; top: 100%; left: 0; z-index: 10; }
+#topnav .wsite-menu-wrap .wsite-menu-wrap { top: 0; left: 100%; }
+#topnav li:hover > .wsite-menu-wrap,
+#topnav li:focus-within > .wsite-menu-wrap,
+#topnav li.menu-open > .wsite-menu-wrap { display: block !important; }
+#topnav .wsite-menu { width: 195px; margin: 0; padding: 0; }
+#topnav .wsite-menu li { float: none; padding: 0; }
+#topnav .wsite-menu li a {
+  float: none;
+  padding: 11px;
+  color: white;
+  background: #5d884a;
+  border-bottom: 1px dashed #a4c195;
+  text-transform: none;
+  font: 13px Tahoma, Geneva, sans-serif;
+  text-align: left;
+}
+#topnav .wsite-menu li a:hover,
+#topnav .wsite-menu li a:focus-visible { background: #7ca26a; }
+#topnav a:focus-visible { outline: 2px solid white; outline-offset: -3px; }
+.archive-lightbox { border: 0; padding: 12px; max-width: 94vw; }
+.archive-lightbox::backdrop { background: rgba(0, 0, 0, .82); }
+.archive-lightbox img { display: block; max-width: 88vw; max-height: 76vh; margin: auto; }
+.archive-lightbox nav { display: flex; justify-content: center; gap: 8px; margin-top: 8px; }

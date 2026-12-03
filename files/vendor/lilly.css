@@ -1,0 +1,7 @@
+
+@font-face {
+	font-family: 'Lilly';
+	src: url("fonts/Lilly/regular.eot");
+	src: url("fonts/Lilly/regular.eot") format('embedded-opentype'),
+			url("fonts/Lilly/regular.ttf") format('truetype');
+}
